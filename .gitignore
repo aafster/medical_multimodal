@@ -29,3 +29,5 @@ checkpoints/*.pth
 # Временные файлы
 *.tmp
 *.temp
+
+app/streamlit_app_backup.py
